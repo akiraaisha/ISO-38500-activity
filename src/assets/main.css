@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-base: #0F172A;
+  --color-muted: #64748B;
+  --color-surface: #FFFFFF;
+  --color-border: #E2E8F0;
+  --color-accent: #1F6FEB;
+  --color-success: #16A34A;
+  --color-warn: #D97706;
+  --color-danger: #DC2626;
+}
+
+html { font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, sans-serif; font-feature-settings: 'cv11', 'ss01', 'ss03'; -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
+body { @apply bg-slate-50 text-base antialiased; letter-spacing: -0.01em; }
+/* ECharts default font — modern, professional */
+.echarts { font-family: 'Inter', system-ui, sans-serif !important; }
+.tabular-nums { font-variant-numeric: tabular-nums; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}
