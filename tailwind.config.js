@@ -14,7 +14,8 @@ export default {
         danger: '#DC2626',
       },
       fontFamily: {
-        sans: ['Inter', 'system-ui', 'sans-serif'],
+        // Use Work Sans for a modern dashboard look
+        sans: ['"Work Sans"', 'system-ui', 'sans-serif'],
         mono: ['"JetBrains Mono"', 'ui-monospace', 'monospace'],
       },
       fontSize: {
@@ -36,4 +37,3 @@ export default {
   },
   plugins: [],
 }
-

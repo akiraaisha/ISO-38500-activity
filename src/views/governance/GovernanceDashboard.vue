@@ -14,7 +14,7 @@ const filters = ref({ dateFrom: '', dateTo: '', region: 'All', status: 'All' })
 
 // ── Professional TAT line chart with threshold bands + gradient area ──
 const tatOption = computed(() => ({
-  title: { text: 'Claim Turnaround Time (days)', left: 'center', top: 6, textStyle: { fontSize: 13, fontWeight: 600, color: '#0F172A', fontFamily: 'Inter' } },
+  title: { text: 'Claim Turnaround Time (days)', left: 'center', top: 6, textStyle: { fontSize: 13, fontWeight: 600, color: '#0F172A', fontFamily: 'Work Sans' } },
   tooltip: {
     trigger: 'axis',
     backgroundColor: 'rgba(15,23,42,0.94)',
@@ -22,23 +22,23 @@ const tatOption = computed(() => ({
     borderWidth: 1,
     borderRadius: 8,
     padding: [10, 14],
-    textStyle: { color: '#F8FAFC', fontSize: 12, fontFamily: 'Inter' },
+    textStyle: { color: '#F8FAFC', fontSize: 12, fontFamily: 'Work Sans' },
     valueFormatter: (v: number) => v.toFixed(1) + ' days',
     axisPointer: { type: 'cross', lineStyle: { color: '#CBD5E1', type: 'dashed' }, crossStyle: { color: '#CBD5E1' } },
   },
-  legend: { data: ['Daily TAT', '7-day MA'], top: 32, textStyle: { fontSize: 11, color: '#475569', fontFamily: 'Inter' }, itemWidth: 12, itemHeight: 12, icon: 'roundRect' },
+  legend: { data: ['Daily TAT', '7-day MA'], top: 32, textStyle: { fontSize: 11, color: '#475569', fontFamily: 'Work Sans' }, itemWidth: 12, itemHeight: 12, icon: 'roundRect' },
   grid: { left: 52, right: 28, top: 72, bottom: 44, containLabel: true },
   xAxis: {
     type: 'category', boundaryGap: false,
     data: ['Jun 14','Jun 15','Jun 16','Jun 17','Jun 18','Jun 19','Jun 20'],
     axisLine: { lineStyle: { color: '#CBD5E1' } },
-    axisLabel: { fontSize: 11, color: '#64748B', fontFamily: 'Inter' },
+    axisLabel: { fontSize: 11, color: '#64748B', fontFamily: 'Work Sans' },
     axisTick: { show: false },
   },
   yAxis: {
-    type: 'value', name: 'days', nameTextStyle: { fontSize: 11, color: '#94A3B8', fontFamily: 'Inter', padding: [0, 0, 0, 4] },
+    type: 'value', name: 'days', nameTextStyle: { fontSize: 11, color: '#94A3B8', fontFamily: 'Work Sans', padding: [0,0,0,4] },
     max: 8, splitLine: { lineStyle: { color: '#F1F5F9', type: 'dashed' } },
-    axisLabel: { fontSize: 11, color: '#64748B', fontFamily: 'Inter' },
+    axisLabel: { fontSize: 11, color: '#64748B', fontFamily: 'Work Sans' },
   },
   visualMap: {
     show: false, type: 'piecewise', dimension: 1,
@@ -60,8 +60,8 @@ const tatOption = computed(() => ({
       markLine: {
         silent: true, symbol: 'none',
         data: [
-          { yAxis: 3, lineStyle: { color: '#16A34A', type: 'dashed', width: 1.5 }, label: { formatter: 'Target ≤3d', position: 'insideEndTop', fontSize: 10, color: '#16A34A', fontFamily: 'Inter', fontWeight: 600 } },
-          { yAxis: 4, lineStyle: { color: '#D97706', type: 'dashed', width: 1.5 }, label: { formatter: 'Warn >4d', position: 'insideEndTop', fontSize: 10, color: '#D97706', fontFamily: 'Inter', fontWeight: 600 } },
+          { yAxis: 3, lineStyle: { color: '#16A34A', type: 'dashed', width: 1.5 }, label: { formatter: 'Target ≤3d', position: 'insideEndTop', fontSize: 10, color: '#16A34A', fontFamily: 'Work Sans', fontWeight: 600 } },
+          { yAxis: 4, lineStyle: { color: '#D97706', type: 'dashed', width: 1.5 }, label: { formatter: 'Warn >4d', position: 'insideEndTop', fontSize: 10, color: '#D97706', fontFamily: 'Work Sans', fontWeight: 600 } },
         ],
       },
     },
@@ -74,12 +74,12 @@ const tatOption = computed(() => ({
 
 // ── Professional ISO 38500 radar with split area styling ──
 const isoOption = computed(() => ({
-  title: { text: 'ISO 38500 Governance Scorecard', left: 'center', top: 6, textStyle: { fontSize: 13, fontWeight: 600, color: '#0F172A', fontFamily: 'Inter' } },
+  title: { text: 'ISO 38500 Governance Scorecard', left: 'center', top: 6, textStyle: { fontSize: 13, fontWeight: 600, color: '#0F172A', fontFamily: 'Work Sans' } },
   tooltip: {
     backgroundColor: 'rgba(15,23,42,0.94)', borderColor: 'rgba(15,23,42,0.94)', borderWidth: 1, borderRadius: 8, padding: [10, 14],
-    textStyle: { color: '#F8FAFC', fontSize: 12, fontFamily: 'Inter' },
+    textStyle: { color: '#F8FAFC', fontSize: 12, fontFamily: 'Work Sans' },
   },
-  legend: { bottom: 4, textStyle: { fontSize: 11, color: '#475569', fontFamily: 'Inter' }, itemWidth: 12, itemHeight: 12, icon: 'roundRect' },
+  legend: { bottom: 4, textStyle: { fontSize: 11, color: '#475569', fontFamily: 'Work Sans' }, itemWidth: 12, itemHeight: 12, icon: 'roundRect' },
   radar: {
     center: ['50%', '54%'], radius: '60%',
     indicator: [
@@ -90,7 +90,7 @@ const isoOption = computed(() => ({
       { name: 'Conformance', max: 100 },
       { name: 'Human Behaviour', max: 100 },
     ],
-    axisName: { color: '#475569', fontSize: 11, fontFamily: 'Inter', fontWeight: 500 },
+    axisName: { color: '#475569', fontSize: 11, fontFamily: 'Work Sans', fontWeight: 500 },
     splitLine: { lineStyle: { color: '#E2E8F0' } },
     splitArea: { areaStyle: { color: ['rgba(248,250,252,0.6)', 'rgba(241,245,249,0.6)'] } },
     axisLine: { lineStyle: { color: '#E2E8F0' } },
@@ -109,10 +109,10 @@ const isoOption = computed(() => ({
 
 // ── Professional coverage gauge with fixed value-text positioning ──
 const coverageOption = computed(() => ({
-  title: { text: 'Population Coverage Rate', left: 'center', top: 6, textStyle: { fontSize: 13, fontWeight: 600, color: '#0F172A', fontFamily: 'Inter' } },
+  title: { text: 'Population Coverage Rate', left: 'center', top: 6, textStyle: { fontSize: 13, fontWeight: 600, color: '#0F172A', fontFamily: 'Work Sans' } },
   tooltip: {
     backgroundColor: 'rgba(15,23,42,0.94)', borderColor: 'rgba(15,23,42,0.94)', borderWidth: 1, borderRadius: 8, padding: [10, 14],
-    textStyle: { color: '#F8FAFC', fontSize: 12, fontFamily: 'Inter' },
+    textStyle: { color: '#F8FAFC', fontSize: 12, fontFamily: 'Work Sans' },
     formatter: '{b}: <b>{c}%</b>',
   },
   series: [{
@@ -130,14 +130,14 @@ const coverageOption = computed(() => ({
     anchor: { show: true, size: 10, itemStyle: { color: '#0F172A', borderColor: '#fff', borderWidth: 2, shadowBlur: 4, shadowColor: 'rgba(15,23,42,0.2)' } },
     axisTick: { show: false },
     splitLine: { length: 10, distance: 4, lineStyle: { color: '#CBD5E1', width: 1 } },
-    axisLabel: { distance: 22, fontSize: 10, color: '#94A3B8', fontFamily: 'Inter' },
+    axisLabel: { distance: 22, fontSize: 10, color: '#94A3B8', fontFamily: 'Work Sans' },
     detail: {
       valueAnimation: true,
       formatter: '{value}%',
-      fontSize: 28, fontWeight: 700, color: '#0F172A', fontFamily: 'Inter',
+      fontSize: 28, fontWeight: 700, color: '#0F172A', fontFamily: 'Work Sans',
       offsetCenter: [0, '38%'],
     },
-    title: { show: true, offsetCenter: [0, '68%'], fontSize: 11, color: '#64748B', fontFamily: 'Inter' },
+    title: { show: true, offsetCenter: [0, '68%'], fontSize: 11, color: '#64748B', fontFamily: 'Work Sans' },
     data: [{ value: 87.3, name: 'Coverage' }],
   }],
 }))

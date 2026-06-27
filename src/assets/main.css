@@ -13,10 +13,10 @@
   --color-danger: #DC2626;
 }
 
-html { font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, sans-serif; font-feature-settings: 'cv11', 'ss01', 'ss03'; -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
+html { font-family: 'Work Sans', system-ui, -apple-system, BlinkMacSystemFont, sans-serif; font-feature-settings: 'cv11', 'ss01', 'ss03'; -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
 body { @apply bg-slate-50 text-base antialiased; letter-spacing: -0.01em; }
 /* ECharts default font — modern, professional */
-.echarts { font-family: 'Inter', system-ui, sans-serif !important; }
+.echarts { font-family: 'Work Sans', system-ui, sans-serif !important; }
 .tabular-nums { font-variant-numeric: tabular-nums; }
 
 @media (prefers-reduced-motion: reduce) {

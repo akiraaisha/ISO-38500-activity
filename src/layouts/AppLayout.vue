@@ -99,7 +99,6 @@ const visibleGroups = computed(() =>
         <span class="h-8 w-8 rounded-lg bg-accent flex items-center justify-center text-white font-bold text-sm">E</span>
         <div class="flex flex-col leading-tight">
           <span class="font-semibold text-base">E-Health Gov</span>
-          <span class="text-[10px] font-medium uppercase tracking-wide text-muted">ISO 38500 · Governance</span>
         </div>
       </div>
       <nav class="flex-1 overflow-y-auto p-3" aria-label="Main navigation">
@@ -128,12 +127,6 @@ const visibleGroups = computed(() =>
           </div>
         </div>
       </nav>
-      <div class="mt-auto border-t border-border px-4 py-3">
-        <div class="flex items-center gap-2 text-[11px] text-muted">
-          <span class="inline-flex h-5 items-center rounded bg-emerald-50 px-1.5 text-[10px] font-semibold text-emerald-700">ISO 38500</span>
-          <span>Aligned governance framework</span>
-        </div>
-      </div>
     </aside>
 
     <!-- Main content -->

@@ -109,16 +109,16 @@ const throughputOption = computed(() => {
   })
   return {
     title: { text: 'Approval Throughput (14d)', left: 'center', top: 6,
-      textStyle: { fontSize: 13, fontWeight: 600, color: '#0F172A', fontFamily: 'Inter' } },
+      textStyle: { fontSize: 13, fontWeight: 600, color: '#0F172A', fontFamily: 'Work Sans' } },
     tooltip: { trigger: 'axis', axisPointer: { type: 'shadow' },
       backgroundColor: 'rgba(15,23,42,0.94)', borderColor: 'rgba(15,23,42,0.94)', borderWidth: 1, borderRadius: 8,
-      textStyle: { color: '#F8FAFC', fontSize: 12, fontFamily: 'Inter' } },
-    legend: { top: 32, textStyle: { fontSize: 11, color: '#475569', fontFamily: 'Inter' }, icon: 'roundRect' },
+      textStyle: { color: '#F8FAFC', fontSize: 12, fontFamily: 'Work Sans' } },
+    legend: { top: 32, textStyle: { fontSize: 11, color: '#475569', fontFamily: 'Work Sans' }, icon: 'roundRect' },
     grid: { left: 48, right: 24, top: 72, bottom: 44, containLabel: true },
     xAxis: { type: 'category', data: days, axisLine: { lineStyle: { color: '#CBD5E1' } },
-      axisLabel: { fontSize: 10, color: '#64748B', fontFamily: 'Inter' }, axisTick: { show: false } },
+      axisLabel: { fontSize: 10, color: '#64748B', fontFamily: 'Work Sans' }, axisTick: { show: false } },
     yAxis: { type: 'value', splitLine: { lineStyle: { color: '#F1F5F9', type: 'dashed' } },
-      axisLabel: { fontSize: 11, color: '#64748B', fontFamily: 'Inter' } },
+      axisLabel: { fontSize: 11, color: '#64748B', fontFamily: 'Work Sans' } },
     series: [
       { name: 'Approved', type: 'bar', stack: 'a', itemStyle: { color: '#16A34A' },
         data: [8,12,10,14,11,9,13,15,12,10,14,16,11,13] },
@@ -132,18 +132,18 @@ const throughputOption = computed(() => {
 
 const officerOption = computed(() => ({
   title: { text: 'Avg Decision Time by Officer', left: 'center', top: 6,
-    textStyle: { fontSize: 13, fontWeight: 600, color: '#0F172A', fontFamily: 'Inter' } },
+    textStyle: { fontSize: 13, fontWeight: 600, color: '#0F172A', fontFamily: 'Work Sans' } },
   tooltip: { trigger: 'axis', axisPointer: { type: 'shadow' } },
   grid: { left: 120, right: 24, top: 56, bottom: 32 },
   xAxis: { type: 'value', name: 'days', splitLine: { lineStyle: { color: '#F1F5F9', type: 'dashed' } } },
   yAxis: { type: 'category', data: ['officer.a@mock','officer.b@mock','officer.c@mock','supervisor@mock'],
-    axisLabel: { fontSize: 11, color: '#475569', fontFamily: 'Inter' } },
+    axisLabel: { fontSize: 11, color: '#475569', fontFamily: 'Work Sans' } },
   series: [{
     type: 'bar', data: [2.8, 3.2, 4.1, 1.9], barWidth: '52%',
     itemStyle: { borderRadius: [0, 6, 6, 0], color: '#1F6FEB' },
     markLine: { silent: true, symbol: 'none',
       data: [{ xAxis: 3, lineStyle: { color: '#16A34A', type: 'dashed', width: 1.5 },
-        label: { formatter: 'SLA 3d', position: 'end', fontSize: 10, color: '#16A34A', fontFamily: 'Inter' } }] },
+        label: { formatter: 'SLA 3d', position: 'end', fontSize: 10, color: '#16A34A', fontFamily: 'Work Sans' } }] },
   }],
 }))
 </script>

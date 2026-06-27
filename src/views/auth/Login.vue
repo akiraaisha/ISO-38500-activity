@@ -118,7 +118,7 @@ function backToPassword() {
 
           <!-- Mock mode: show the generated OTP code -->
           <div v-if="mfaCode" class="rounded-lg border border-blue-200 bg-blue-50 px-3 py-2 text-center">
-            <p class="text-xs text-muted">Mock OTP code (auto-filled):</p>
+            <p class="text-xs text-muted">Mock OTP Code (Auto-Filled):</p>
             <p class="font-mono text-lg font-bold tracking-[0.3em] text-accent">{{ mfaCode }}</p>
           </div>
 
@@ -156,23 +156,23 @@ function backToPassword() {
       </form>
 
       <!-- Mock account picker -->
-      <div class="mt-4 rounded-lg border border-border bg-slate-50 p-3">
-        <p class="mb-2 text-xs font-medium text-muted">Demo accounts (click to fill):</p>
+      <div class="mt-4 rounded-lg border border-border bg-slate-50 p-3 max-h-48 overflow-y-auto overflow-x-auto mx-[-0.75rem] w-[calc(100%+1.5rem)]">
+        <p class="mb-2 text-xs font-medium text-muted">Demo Acounts (click to fill):</p>
         <div class="flex flex-wrap gap-2">
           <button
             v-for="acc in mockAccounts"
             :key="acc.email"
             type="button"
-            class="rounded-full border border-border bg-surface px-3 py-1 text-xs text-slate-700 transition hover:border-accent hover:text-accent"
+            class="rounded-full border border-border bg-surface px-3 py-1 text-xs text-slate-700 transition hover:border-accent hover:text-accent whitespace-nowrap"
             @click="fillAccount(acc.email)"
           >
             {{ acc.label }}
           </button>
         </div>
-        <p class="mt-2 text-xs text-muted">Password: <code class="rounded bg-slate-200 px-1">demo</code> · OTP code is generated automatically</p>
+        <p class="mt-2 text-xs text-muted text-center font-bold">Password: <code class="rounded bg-slate-200 px-1">demo</code> · OTP Code is generated automatically.</p>
       </div>
 
-      <p class="mt-4 text-center text-xs text-muted">● Mock environment — no real PHI is used.</p>
+      <p class="mt-4 text-center text-xs text-muted">● Mock Environment — no real PHI is used.</p>
     </div>
   </div>
 </template>

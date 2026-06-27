@@ -19,15 +19,15 @@ const statusFilter = ref('All')
 const selection = ref<string[]>([])
 
 const throughputOption = computed(() => ({
-  title: { text: 'Daily Claims Throughput', left: 'center', top: 6, textStyle: { fontSize: 13, fontWeight: 600, color: '#0F172A', fontFamily: 'Inter' } },
+  title: { text: 'Daily Claims Throughput', left: 'center', top: 6, textStyle: { fontSize: 13, fontWeight: 600, color: '#0F172A', fontFamily: 'Work Sans' } },
   tooltip: {
     trigger: 'axis', axisPointer: { type: 'shadow', shadowStyle: { color: 'rgba(31,111,235,0.06)' } },
     backgroundColor: 'rgba(15,23,42,0.94)', borderColor: 'rgba(15,23,42,0.94)', borderWidth: 1, borderRadius: 8, padding: [10, 14],
-    textStyle: { color: '#F8FAFC', fontSize: 12, fontFamily: 'Inter' },
+    textStyle: { color: '#F8FAFC', fontSize: 12, fontFamily: 'Work Sans' },
   },
   grid: { left: 48, right: 24, top: 56, bottom: 36, containLabel: true },
-  xAxis: { type: 'category', data: ['Mon','Tue','Wed','Thu','Fri','Sat','Sun'], axisLine: { lineStyle: { color: '#CBD5E1' } }, axisLabel: { fontSize: 11, color: '#64748B', fontFamily: 'Inter' }, axisTick: { show: false } },
-  yAxis: { type: 'value', splitLine: { lineStyle: { color: '#F1F5F9', type: 'dashed' } }, axisLabel: { fontSize: 11, color: '#64748B', fontFamily: 'Inter' } },
+  xAxis: { type: 'category', data: ['Mon','Tue','Wed','Thu','Fri','Sat','Sun'], axisLine: { lineStyle: { color: '#CBD5E1' } }, axisLabel: { fontSize: 11, color: '#64748B', fontFamily: 'Work Sans' }, axisTick: { show: false } },
+  yAxis: { type: 'value', splitLine: { lineStyle: { color: '#F1F5F9', type: 'dashed' } }, axisLabel: { fontSize: 11, color: '#64748B', fontFamily: 'Work Sans' } },
   series: [{
     type: 'bar', data: [120, 145, 98, 167, 134, 78, 56], barWidth: '52%',
     itemStyle: {
